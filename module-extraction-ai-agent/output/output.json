@@ -1,0 +1,1270 @@
+[
+  {
+    "module": "WordPress overview",
+    "Description": "Are you new to WordPress? Learn how to get started now.",
+    "Submodules": {
+      "Where to start?": "Are you new to WordPress? Learn how to get started now.",
+      "FAQs": "A list of common WordPress questions from the community.",
+      "About WordPress": "Learn more about the WordPress project and its history."
+    }
+  },
+  {
+    "module": "Technical guides",
+    "Description": "Learn how to install WordPress and keep it secure and healthy.",
+    "Submodules": {
+      "Installation": "Need a hand installing WordPress? This section will help you.",
+      "Maintenance": "Keep your site updated and ready with the articles in this section.",
+      "Security": "Everything you need to know to protect your site, from password best practices to privacy."
+    }
+  },
+  {
+    "module": "Support guides",
+    "Description": "Get to know how to publish with WordPress.",
+    "Submodules": {
+      "Dashboard": "Get to know the control center of your site.",
+      "Publishing": "Learn how to create and publish your content.",
+      "Media": "Learn how to manage your media files."
+    }
+  },
+  {
+    "module": "Customization",
+    "Description": "Get the look and feel you want on your site.",
+    "Submodules": {
+      "Appearance": "Learn how to give the look and feel you want to your site.",
+      "Default themes": "Get information on the default themes that ship with WordPress.",
+      "Media Blocks": "Learn about the Audio, Cover, File, Gallery, Image, Media & Text, and the Video blocks.",
+      "Text Blocks": "Learn about the basic text blocks that make up the main content of your website.",
+      "Design Blocks": "Learn about the various layout blocks, including Group, Row, Stack, Buttons, Columns, and more.",
+      "Embed Blocks": "Learn about all the included embed blocks, and how to configure them.",
+      "Widget Blocks": "Learn about Archives, Calendar, and the other blocks that are available to use as widgets.",
+      "Theme Blocks": "Learn about how to apply theme-specific blocks for your block themes and custom templates."
+    }
+  },
+  {
+    "module": "Get more help",
+    "Description": "Report an error or change in the documentation issue tracker.",
+    "Submodules": {}
+  },
+  {
+    "module": "Themes",
+    "Description": "Over 14,000 free themes to customize your WordPress site.",
+    "Submodules": {}
+  },
+  {
+    "module": "Layout",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Features",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Subjects",
+    "Description": "* Twenty Twenty-Five.",
+    "Submodules": {
+      "Twenty Twenty-Five": "Twenty Twenty-Five",
+      "Hello Elementor": "Hello Elementor",
+      "Twenty Twenty-Four": "Twenty Twenty-Four",
+      "Twenty Twenty-Three": "Twenty Twenty-Three",
+      "Bluehost Blueprint": "Bluehost Blueprint",
+      "Twenty Twenty-One": "Twenty Twenty-One",
+      "Twenty Twenty-Two": "Twenty Twenty-Two"
+    }
+  },
+  {
+    "module": "Twenty Twenty-Five",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Hello Elementor",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Astra",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Twenty Twenty-Four",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Twenty Twenty-Three",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Hello Biz",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Kadence",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Bluehost Blueprint",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Extendable",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "OceanWP",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Twenty Twenty-One",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Twenty Twenty-Two",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Add your theme",
+    "Description": "The WordPress theme directory is used by millions of WordPress users all over the world.",
+    "Submodules": {}
+  },
+  {
+    "module": "Create a theme",
+    "Description": "Want to learn how to build a great theme? Read the Theme Developer Handbook to learn everything about WordPress theme development.",
+    "Submodules": {}
+  },
+  {
+    "module": "Stay up-to-date",
+    "Description": "Trying to ensure a great experience for the theme authors and users, means that theme requirements change from time to time.",
+    "Submodules": {}
+  },
+  {
+    "module": "Pressable",
+    "Description": "Pressable delivers reliable, scalable WordPress hosting that empowers businesses and agencies to grow with confidence.",
+    "Submodules": {}
+  },
+  {
+    "module": "Bluehost",
+    "Description": "org's longest running recommended host and offers the ultimate WordPress platform that powers millions of websites.",
+    "Submodules": {}
+  },
+  {
+    "module": "Hostinger",
+    "Description": "5 million clients worldwide, offers fast and secure managed WordPress hosting.",
+    "Submodules": {}
+  },
+  {
+    "module": "Host Feedback",
+    "Description": "We\u2019re committed to helping create a wholesome and hassle-free WordPress hosting environment.",
+    "Submodules": {}
+  },
+  {
+    "module": "Be Listed on This Page",
+    "Description": "We\u2019ll be looking at this list several times a year, so keep an eye out for us re-opening the survey for hosts to submit themselves for inclusion.",
+    "Submodules": {}
+  },
+  {
+    "module": "Media blocks",
+    "Description": "* Media & Text block.",
+    "Submodules": {
+      "Media & Text block": "Media & Text block"
+    }
+  },
+  {
+    "module": "Plugins",
+    "Description": "Extend your WordPress experience! Browse over 60,000 free plugins.",
+    "Submodules": {
+      "(1,156total ratings)The best anti-spam protection...": "(1,156total ratings)The best anti-spam protection to block spam comments and spam in a contact form. The most trusted antispam solution for WordPress and WooCommerce.",
+      "(2,357total ratings)Improve your WP security...": "(2,357total ratings)Improve your WP security with powerful one-click tools like backup, WAF, and malware scan. Includes free tools like stats, CDN and social sharing.",
+      "(176total ratings)Health Check identifies common...": "(176total ratings)Health Check identifies common problems, and helps you troubleshoot plugin and theme conflicts.",
+      "(3,855total ratings)The Gutenberg plugin adds...": "(3,855total ratings)The Gutenberg plugin adds editing, customization, and site building to WordPress. Use it to test beta features before their official release.",
+      "(47total ratings)Performance plugin from the...": "(47total ratings)Performance plugin from the WordPress Performance Team, which is a collection of standalone performance features.",
+      "(344total ratings)bbPress is forum software for WordPress.": "(344total ratings)bbPress is forum software for WordPress.",
+      "(7total ratings)Test different versions of jQuery.": "(7total ratings)Test different versions of jQuery.",
+      "(195total ratings)Enable Two-Factor Authentication (2FA)...": "(195total ratings)Enable Two-Factor Authentication (2FA) using time-based one-time passwords (TOTP), Universal 2nd Factor (U2F), email, and backup verification codes.",
+      "(16total ratings)Making internationalization/localization in WordPress...": "(16total ratings)Making internationalization/localization in WordPress faster than ever before.",
+      "(17total ratings)Choose languages for displaying...": "(17total ratings)Choose languages for displaying WordPress in, in order of preference."
+    }
+  },
+  {
+    "module": "Design blocks",
+    "Description": "* (Deprecated)Button block.",
+    "Submodules": {
+      "(Deprecated)Button block": "(Deprecated)Button block",
+      "Accordion block": "Accordion block",
+      "Page Break block": "Page Break block",
+      "Separator block": "Separator block",
+      "Synced Patterns (Reusable blocks)": "Synced Patterns (Reusable blocks)"
+    }
+  },
+  {
+    "module": "Meet WordPress",
+    "Description": "The open source publishing platform of choice for millions of websites worldwide\u2014from creators and small businesses to enterprises.",
+    "Submodules": {}
+  },
+  {
+    "module": "Design",
+    "Description": "Create any website with flexible design tools and the power of blocks.",
+    "Submodules": {}
+  },
+  {
+    "module": "Build",
+    "Description": "See how your site will look in real time, even as you add, edit, and rearrange content\u2014with intuitive editing and integrated features to manage it all.",
+    "Submodules": {}
+  },
+  {
+    "module": "Extend",
+    "Description": "Make your site do whatever you need it to.",
+    "Submodules": {}
+  },
+  {
+    "module": "See what's new",
+    "Description": "9 you can work together, create faster, and build with more control.",
+    "Submodules": {}
+  },
+  {
+    "module": "One platform, a universe of possibilities",
+    "Description": "Discover a collection of website examples from around the world, curated to spotlight gorgeous design, technical innovation, and the limitless power of WordPress.",
+    "Submodules": {}
+  },
+  {
+    "module": "Meet the WordPress community",
+    "Description": "Behind the technology is a diverse collective of people collaborating and gathering from around the world.",
+    "Submodules": {}
+  },
+  {
+    "module": "Build for yourself, not by yourself",
+    "Description": "Whether you\u2019re an entrepreneur, professional developer, or first-time blogger, there\u2019s a library of resources and learning tools ready for you.",
+    "Submodules": {}
+  },
+  {
+    "module": "Latest WordPress news",
+    "Description": "* 2026 Global Partner Program AnnouncementCommunity\u00b7December 10, 2025.",
+    "Submodules": {
+      "2026 Global Partner Program AnnouncementCommunity\u00b7December 10, 2025": "2026 Global Partner Program AnnouncementCommunity\u00b7December 10, 2025",
+      "State of the Word 2025:...": "State of the Word 2025: Innovation Shaped by CommunityCommunity\u00b7December 3, 2025",
+      "WordPress 6.9 \u201cGene\u201dGeneral\u00b7December 2, 2025": "WordPress 6.9 \u201cGene\u201dGeneral\u00b7December 2, 2025"
+    }
+  },
+  {
+    "module": "Get started",
+    "Description": "Find everything you need to get started, download the platform, find hosting, and more\u2014whether it\u2019s your first site or your ninety-first site.",
+    "Submodules": {}
+  },
+  {
+    "module": "Five for the Future",
+    "Description": "Commit to the future of WordPress and the open web.",
+    "Submodules": {}
+  },
+  {
+    "module": "Take your seat at the table",
+    "Description": "Organizations that participate in Five for the Future play a key role in shaping the future of WordPress.",
+    "Submodules": {}
+  },
+  {
+    "module": "Gain a strategic advantage",
+    "Description": "Sync your business objectives with WordPress\u2019s development to stay current with platform trends, and get early insight into WordPress releases to inform your product decisions.",
+    "Submodules": {}
+  },
+  {
+    "module": "Recruit and develop top talent",
+    "Description": "Connect with a global network of professionals who already contribute to open source.",
+    "Submodules": {}
+  },
+  {
+    "module": "Represent your and your client\u2019s needs",
+    "Description": "Represent your customers\u2019 or clients\u2019 perspectives within the WordPress community.",
+    "Submodules": {}
+  },
+  {
+    "module": "Extend your expertise across WordPress",
+    "Description": "The WordPress project is uniquely set up to benefit from contributing teams across all disciplines.",
+    "Submodules": {
+      "Community building and management": "Community building and management",
+      "Translation and localization": "Translation and localization",
+      "Training and education": "Training and education"
+    }
+  },
+  {
+    "module": "Shape the future of WordPress",
+    "Description": "Become a Five for the Future participant.",
+    "Submodules": {
+      "Contribute as an organization": "Contribute as an organization",
+      "Contribute as an individual": "Contribute as an individual"
+    }
+  },
+  {
+    "module": "Driving WordPress Forward",
+    "Description": "org every year by supporting the Make/WordPress Slack instance, the main platform for real-time communication within the WordPress project.",
+    "Submodules": {
+      "Salesforce empowers WordPress": "Salesforce donates around $8.8 million USD to WordPress.org every year by supporting the Make/WordPress Slack instance, the main platform for real-time communication within the WordPress project. Read more about their contribution.",
+      "Contributor experiences": "Milana Cap has been serving as a co-representative for the Documentation team since 2021."
+    }
+  },
+  {
+    "module": "Get WordPress",
+    "Description": "Everything you need to set up your site just the way you want it.",
+    "Submodules": {}
+  },
+  {
+    "module": "Download and install it yourself",
+    "Description": "For anyone comfortable getting their own hosting and domain.",
+    "Submodules": {}
+  },
+  {
+    "module": "Howdy!",
+    "Description": "You're an important part of the global community that has used, built, and transformed the platform into what it is today.",
+    "Submodules": {}
+  },
+  {
+    "module": "Set up with a hosting provider",
+    "Description": "For anyone looking for the simplest way to start.",
+    "Submodules": {}
+  },
+  {
+    "module": "Powerful right out of the box",
+    "Description": "WordPress combines simplicity for users and publishers with under-the-hood complexity for developers.",
+    "Submodules": {}
+  },
+  {
+    "module": "You've got WordPress. What's next?",
+    "Description": "If you need help getting started, these resources can help you find your way.",
+    "Submodules": {
+      "WordPress courses\u2197": "WordPress courses\u2197",
+      "Developer resources\u2197": "Developer resources\u2197",
+      "WordPress support\u2197": "WordPress support\u2197"
+    }
+  },
+  {
+    "module": "Inspiration strikes anywhere",
+    "Description": "Create and update content on the go with the WordPress app.",
+    "Submodules": {}
+  },
+  {
+    "module": "Media",
+    "Description": "* Inserting images into posts and pages (Block Editor).",
+    "Submodules": {
+      "Audio Shortcode": "Audio Shortcode",
+      "Image size and quality": "Image size and quality",
+      "Inserting images into posts and pages (Block Editor)": "Inserting images into posts and pages (Block Editor)",
+      "Inserting images into posts and pages (Classic Editor)": "Inserting images into posts and pages (Classic Editor)",
+      "The WordPress Gallery (Block Editor)": "The WordPress Gallery (Block Editor)",
+      "The WordPress Gallery (Classic Editor)": "The WordPress Gallery (Classic Editor)",
+      "Use image and file attachments": "Use image and file attachments"
+    }
+  },
+  {
+    "module": "Installation",
+    "Description": "* Hosting WordPress.",
+    "Submodules": {
+      "Hosting WordPress": "Hosting WordPress",
+      "Search Engine Optimization": "Search Engine Optimization",
+      "Use automated installation": "Use automated installation"
+    }
+  },
+  {
+    "module": "Maintenance",
+    "Description": "* Administer your Blog.",
+    "Submodules": {
+      "Administer your Blog": "Administer your Blog",
+      "Plugin and themes auto-updates": "Plugin and themes auto-updates",
+      "Updating WordPress": "Updating WordPress",
+      "WordPress Housekeeping": "WordPress Housekeeping",
+      "WordPress site maintenance": "WordPress site maintenance"
+    }
+  },
+  {
+    "module": "Security",
+    "Description": "WordPress has strict security standards that make it a popular CMS for enterprise companies around the world.",
+    "Submodules": {
+      "Password Best Practices": "Password Best Practices",
+      "Why should I use HTTPS": "Why should I use HTTPS",
+      "WordPress Privacy": "WordPress Privacy"
+    }
+  },
+  {
+    "module": "Forums",
+    "Description": "A space to ask and discuss all things WordPress.",
+    "Submodules": {
+      "Installing WordPress": "Need help or have questions while setting up WordPress? This is the spot for you.",
+      "Fixing WordPress": "This forum is for questions and issues encountered after installing WordPress.",
+      "Developing with WordPress": "Advanced techniques and discussions on WordPress development.",
+      "WordPress Mobile App": "A forum for help on questions specific to the WordPress mobile apps.",
+      "Networking WordPress": "Questions and discussions about running a network of WordPress sites.",
+      "Accessibility": "Inquiries concerning WordPress accessibility and assistive technologies.",
+      "Localhost Installs": "A forum for topics related to installing WordPress on your computer.",
+      "Everything else WordPress": "General discussion and questions not covered in other forums.",
+      "Requests and Feedback": "Feature suggestions and constructive feedback to improve WordPress.",
+      "Alpha/Beta/RC": "Feedback and bug reports on WordPress development versions."
+    }
+  },
+  {
+    "module": "Themes & Plugins",
+    "Description": "Looking for help with a WordPress theme or plugin ? Head to the theme or plugin's page and find the \"View support forum\" link to visit its specific forum.",
+    "Submodules": {}
+  },
+  {
+    "module": "Topics",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "More resources",
+    "Description": "Find the information you need to get the most out of WordPress.",
+    "Submodules": {
+      "Documentation": "Find the information you need to get the most out of WordPress.",
+      "Support Handbook": "Learn how to get involved and provide support in the forums."
+    }
+  },
+  {
+    "module": "Dashboard",
+    "Description": "* Appearance Widgets Screen (Classic Editor).",
+    "Submodules": {
+      "Administration Screens": "Administration Screens",
+      "Appearance Menus Screen": "Appearance Menus Screen",
+      "Appearance Theme File Editor Screen": "Appearance Theme File Editor Screen",
+      "Appearance Themes Screen": "Appearance Themes Screen",
+      "Appearance Widgets Screen (Classic Editor)": "Appearance Widgets Screen (Classic Editor)",
+      "Block-based Widgets Editor": "Block-based Widgets Editor",
+      "Comments screen": "Comments screen",
+      "Dashboard screen": "Dashboard screen",
+      "Dashboard Updates screen": "Dashboard Updates screen",
+      "Distraction Free mode": "Distraction Free mode"
+    }
+  },
+  {
+    "module": "Publishing",
+    "Description": "* Set blog content visibility (Block Editor).",
+    "Submodules": {
+      "Comment moderation": "Comment moderation",
+      "Comments in WordPress": "Comments in WordPress",
+      "Create a search page": "Create a search page",
+      "Create a static front page": "Create a static front page",
+      "Customize date and time format": "Customize date and time format",
+      "Customize permalinks": "Customize permalinks",
+      "How WordPress processes Post Content": "How WordPress processes Post Content",
+      "Pages Add New screen": "Pages Add New screen",
+      "Protect posts with password": "Protect posts with password",
+      "Set blog content visibility (Block Editor)": "Set blog content visibility (Block Editor)"
+    }
+  },
+  {
+    "module": "Theme blocks",
+    "Description": "Theme Blocks are a collection of blocks specifically designed to help you customize and build your WordPress theme directly in the Site Editor.",
+    "Submodules": {
+      "Archive Title block": "Archive Title block",
+      "Categories block": "Categories block",
+      "Comment  Author Name block": "Comment  Author Name block",
+      "Comment Content block": "Comment Content block",
+      "Comment Date block": "Comment Date block",
+      "Comment Edit Link block": "Comment Edit Link block",
+      "Comment Reply Link block": "Comment Reply Link block",
+      "Comment Template block": "Comment Template block",
+      "Comments Count block": "Comments Count block",
+      "Comments Link block": "Comments Link block"
+    }
+  },
+  {
+    "module": "Widget blocks",
+    "Description": "* Archives block.",
+    "Submodules": {
+      "Categories List block": "Categories List block",
+      "Latest Comments block": "Latest Comments block",
+      "Latest Posts block": "Latest Posts block",
+      "Page List block": "Page List block",
+      "Shortcode block": "Shortcode block",
+      "Social Icons block": "Social Icons block",
+      "Tag Cloud block": "Tag Cloud block"
+    }
+  },
+  {
+    "module": "Where to start",
+    "Description": "* First steps with WordPress (Block Editor).",
+    "Submodules": {
+      "First steps with WordPress (Block Editor)": "First steps with WordPress (Block Editor)",
+      "First steps with WordPress (Classic Editor)": "First steps with WordPress (Classic Editor)",
+      "Get started with WordPress": "Get started with WordPress",
+      "Introduction to Blogging": "Introduction to Blogging",
+      "Where to find WordPress help": "Where to find WordPress help",
+      "WordPress Glossary": "WordPress Glossary",
+      "WordPress Semantics": "WordPress Semantics"
+    }
+  },
+  {
+    "module": "Blocks",
+    "Description": "Block components.",
+    "Submodules": {}
+  },
+  {
+    "module": "Build without limits",
+    "Description": "The technology that powers much of the web has never been easier to learn.",
+    "Submodules": {}
+  },
+  {
+    "module": "WordPress\u2019s secret power",
+    "Description": "Blocks are the visual foundation of WordPress, and can be used to create and manage every part of your site.",
+    "Submodules": {}
+  },
+  {
+    "module": "Complete creative control",
+    "Description": "The WordPress editor is the default way to insert, transform, style, and move your blocks around on a visual canvas thanks to a simple drag-and-drop interface.",
+    "Submodules": {}
+  },
+  {
+    "module": "Create your own",
+    "Description": "If you can't find a block that suits your needs, create your own.",
+    "Submodules": {}
+  },
+  {
+    "module": "See what's new with blocks",
+    "Description": "The latest major WordPress version includes updates that can improve the blocks you use and enhance your overall site-building experience.",
+    "Submodules": {}
+  },
+  {
+    "module": "Only the beginning",
+    "Description": "While blocks are powerful on their own, they\u2019re also part of something bigger and can be combined or deployed in various ways.",
+    "Submodules": {
+      "Where to start?": "Are you new to WordPress? Learn how to get started now.",
+      "FAQs": "A list of common WordPress questions from the community.",
+      "About WordPress": "Learn more about the WordPress project and its history.",
+      "Installation": "Need a hand installing WordPress? This section will help you.",
+      "Maintenance": "Keep your site updated and ready with the articles in this section.",
+      "Security": "Everything you need to know to protect your site, from password best practices to privacy.",
+      "Dashboard": "Get to know the control center of your site.",
+      "Publishing": "Learn how to create and publish your content.",
+      "Media": "Learn how to manage your media files.",
+      "Appearance": "Learn how to give the look and feel you want to your site.",
+      "Default themes": "Get information on the default themes that ship with WordPress.",
+      "Media Blocks": "Learn about the Audio, Cover, File, Gallery, Image, Media & Text, and the Video blocks.",
+      "Text Blocks": "Learn about the basic text blocks that make up the main content of your website.",
+      "Design Blocks": "Learn about the various layout blocks, including Group, Row, Stack, Buttons, Columns, and more.",
+      "Embed Blocks": "Learn about all the included embed blocks, and how to configure them.",
+      "Widget Blocks": "Learn about Archives, Calendar, and the other blocks that are available to use as widgets.",
+      "Theme Blocks": "Learn about how to apply theme-specific blocks for your block themes and custom templates."
+    }
+  },
+  {
+    "module": "Default themes",
+    "Description": "* Twenty Twenty-FiveTwenty Twenty-Five changelog.",
+    "Submodules": {
+      "Twenty Twenty-FiveTwenty Twenty-Five changelog": "Twenty Twenty-FiveTwenty Twenty-Five changelog",
+      "Twenty Twenty-Five changelog": "Twenty Twenty-Five changelog",
+      "Twenty Twenty-FourTwenty Twenty-Four changelog": "Twenty Twenty-FourTwenty Twenty-Four changelog",
+      "Twenty Twenty-Four changelog": "Twenty Twenty-Four changelog",
+      "Twenty Twenty-ThreeTwenty Twenty-Three Changelog": "Twenty Twenty-ThreeTwenty Twenty-Three Changelog",
+      "Twenty Twenty-Three Changelog": "Twenty Twenty-Three Changelog",
+      "Twenty Twenty-TwoTwenty Twenty-Two changelog": "Twenty Twenty-TwoTwenty Twenty-Two changelog",
+      "Twenty Twenty-Two changelog": "Twenty Twenty-Two changelog",
+      "Twenty Twenty-OneTwenty Twenty-One changelog": "Twenty Twenty-OneTwenty Twenty-One changelog",
+      "Twenty Twenty-One changelog": "Twenty Twenty-One changelog"
+    }
+  },
+  {
+    "module": "Text blocks",
+    "Description": "* Footnotes block.",
+    "Submodules": {
+      "Footnotes block": "Footnotes block",
+      "Paragraph block": "Paragraph block",
+      "Preformatted block": "Preformatted block",
+      "Pullquote block": "Pullquote block",
+      "Terms Query block": "Terms Query block",
+      "Time to Read block": "Time to Read block"
+    }
+  },
+  {
+    "module": "News",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Latest Release",
+    "Description": "See All Releases.",
+    "Submodules": {}
+  },
+  {
+    "module": "Latest Posts",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "People of WordPress",
+    "Description": "* People of WordPress: Sunita Rai.",
+    "Submodules": {
+      "People of WordPress: Stefano Cassone": "See All People",
+      "People of WordPress: Sunita Rai": "People of WordPress: Sunita Rai",
+      "People of WordPress: Artemy Kaydash": "People of WordPress: Artemy Kaydash",
+      "People of WordPress: Ihtisham Zahoor": "People of WordPress: Ihtisham Zahoor",
+      "People of WordPress: Allison Dye": "People of WordPress: Allison Dye"
+    }
+  },
+  {
+    "module": "Education",
+    "Description": "Empowering the next generation of open web creators.",
+    "Submodules": {}
+  },
+  {
+    "module": "About",
+    "Description": "Creating clear, accessible pathways into the open-source ecosystem.",
+    "Submodules": {}
+  },
+  {
+    "module": "Our Mission",
+    "Description": "We aim to bring WordPress education directly to students on campus, empowering them to discover the platform's potential for their studies and future careers.",
+    "Submodules": {}
+  },
+  {
+    "module": "The Initiatives",
+    "Description": "WordPress Education offers three core initiatives, each one provides practical ways for learners to develop skills, connect with the community, and contribute to open-source projects.",
+    "Submodules": {}
+  },
+  {
+    "module": "See what\u2019s happening across initiatives",
+    "Description": "* Call for Volunteers: Support Our Education ProgramsDecember 18, 2025WordPress Campus Connect is growing, and we need community support to advance key initiatives.",
+    "Submodules": {
+      "Call for Volunteers: Support Our...": "Call for Volunteers: Support Our Education ProgramsDecember 18, 2025WordPress Campus Connect is growing, and we need community support to advance key initiatives. We are seeking assistance in the [\u2026]",
+      "WordPress Credits Mentor Huddles \u2013...": "WordPress Credits Mentor Huddles \u2013 Notes and Next StepsDecember 12, 2025WP Credits Mentor huddles will take place on Slack in the private mentor channel, with the following sessions:\u2013 last Wednesday [\u2026]",
+      "Monthly Education Buzz Report \u2013...": "Monthly Education Buzz Report \u2013 November 2025December 4, 2025Welcome to the Monthly Education Buzz Report, your go-to source for highlights and updates on the WordPress Campus connect, WordPress [\u2026]"
+    }
+  },
+  {
+    "module": "Join the Movement!",
+    "Description": "WordPress Education is powered by people who believe in open learning and collaboration.",
+    "Submodules": {}
+  },
+  {
+    "module": "Photos",
+    "Description": "Browse over 31,000 free photos.",
+    "Submodules": {}
+  },
+  {
+    "module": "Categories",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Colors",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Orientation",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Sort",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Contribute",
+    "Description": "The WordPress Photo Directory is the perfect place to release your photos into the public domain for the benefit of all.",
+    "Submodules": {}
+  },
+  {
+    "module": "License",
+    "Description": "No rights are reserved, so you are free to use the photos anywhere, for any purpose, without the need for attribution.",
+    "Submodules": {}
+  },
+  {
+    "module": "FAQ",
+    "Description": "Learn more about licensing, usage, and adding your photos to the WordPress Photo Directory via Frequently Asked Questions.",
+    "Submodules": {}
+  },
+  {
+    "module": "Showcase",
+    "Description": "The best websites, built with WordPress.",
+    "Submodules": {}
+  },
+  {
+    "module": "Popular tags",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Flavors",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Featured sites",
+    "Description": "* The Atavist MagazinePublication.",
+    "Submodules": {
+      "The Atavist MagazinePublication": "The Atavist MagazinePublication",
+      "The Line HotelsBusiness": "The Line HotelsBusiness",
+      "Women in SoccerCommunity": "Women in SoccerCommunity",
+      "AD Dal PozzoStore": "AD Dal PozzoStore",
+      "PichiAvoCreative": "PichiAvoCreative",
+      "The Noguchi MuseumCreative": "The Noguchi MuseumCreative",
+      "CaeserstoneStore": "CaeserstoneStore",
+      "Ubisoft Qu\u00e9becBusiness": "Ubisoft Qu\u00e9becBusiness",
+      "Ray Charles Video MuseumCreative": "Ray Charles Video MuseumCreative",
+      "Art Gallery of BallaratCreative": "Art Gallery of BallaratCreative"
+    }
+  },
+  {
+    "module": "View all sites",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Feeling inspired?",
+    "Description": "Start building a website you love on the open source platform that powers the web.",
+    "Submodules": {}
+  },
+  {
+    "module": "Want to be featured?",
+    "Description": "Join other beautifully designed sites in the WordPress Showcase by filling out this form.",
+    "Submodules": {}
+  },
+  {
+    "module": "Patterns",
+    "Description": "Add a beautiful, ready-to-go layout to any WordPress site with a simple copy/paste.",
+    "Submodules": {}
+  },
+  {
+    "module": "Filter",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "All patterns",
+    "Description": "* Intro area with heading and imageIntro area with heading and image.",
+    "Submodules": {
+      "Intro area with heading and...": "Intro area with heading and imageIntro area with heading and image",
+      "Centered image with two-tone background...": "Centered image with two-tone background colorCentered image with two-tone background color",
+      "Fullwidth Dark Banner with Heading...": "Fullwidth Dark Banner with Heading Top LeftFullwidth Dark Banner with Heading Top Left",
+      "Fullwidth cover with repeating gradient...": "Fullwidth cover with repeating gradient textFullwidth cover with repeating gradient text",
+      "Fullwidth, vertically aligned headline on...": "Fullwidth, vertically aligned headline on right with description on leftFullwidth, vertically aligned headline on right with description on left",
+      "Fullwidth headline with links and...": "Fullwidth headline with links and gradient offset backgroundFullwidth headline with links and gradient offset background",
+      "Heading, Paragraph, Button with Two...": "Heading, Paragraph, Button with Two ImagesHeading, Paragraph, Button with Two Images",
+      "Bold sale banner with geometric...": "Bold sale banner with geometric backgroundBold sale banner with geometric background",
+      "Offset bold paragraph text with...": "Offset bold paragraph text with varying opacityOffset bold paragraph text with varying opacity",
+      "Offset text with a brutalist...": "Offset text with a brutalist design vibeOffset text with a brutalist design vibe"
+    }
+  },
+  {
+    "module": "Intro area with heading and image",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Centered image with two-tone background color",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Fullwidth Dark Banner with Heading Top Left",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Fullwidth cover with repeating gradient text",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Fullwidth, vertically aligned headline on right with description on left",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Fullwidth headline with links and gradient offset background",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Heading, Paragraph, Button with Two Images",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Bold sale banner with geometric background",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Offset bold paragraph text with varying opacity",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Offset text with a brutalist design vibe",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Fullscreen image with right content area",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Cover Image with Bold Heading and Button, Left",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Cover Image with Bold Heading and Button",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Fullscreen cover image gallery",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Fullwidth posts with uppercase titles",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Fullwidth posts titles with dates",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Text-only header with tagline",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Simple header with tagline",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Fullwidth site title and menu button",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Fullwidth header with hero image",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Header inside full-width background image",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Simple header with dark background",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Centered header with logo",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Fullwidth header with large font size",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "What\u2019s a pattern?",
+    "Description": "A block pattern is a collection of blocks you can insert into your site and customize with your own content.",
+    "Submodules": {}
+  },
+  {
+    "module": "Share your patterns",
+    "Description": "Showcase your creations and make them publicly available in the Block Pattern Directory.",
+    "Submodules": {}
+  },
+  {
+    "module": "Appearance",
+    "Description": "* Additional guide to using the Site Editor.",
+    "Submodules": {
+      "Additional guide to using the Site Editor": "Additional guide to using the Site Editor",
+      "Assign custom fields": "Assign custom fields",
+      "Comparing Patterns, Template Parts, and...": "Comparing Patterns, Template Parts, and Synced Patterns (Reusable Blocks)",
+      "Create a Favicon": "Create a Favicon",
+      "Introduction to Plugins": "Introduction to Plugins",
+      "Layout Settings overview": "Layout Settings overview",
+      "Position Settings overview": "Position Settings overview",
+      "Styles overview": "Styles overview",
+      "The Font Library": "The Font Library",
+      "Work with themes": "Work with themes"
+    }
+  },
+  {
+    "module": "Block Editor",
+    "Description": "* Block Error: Unexpected or Invalid Content.",
+    "Submodules": {
+      "Adding a new block": "Adding a new block",
+      "Block Directory": "Block Directory",
+      "Block Error: Unexpected or Invalid Content": "Block Error: Unexpected or Invalid Content",
+      "Block Pattern Directory": "Block Pattern Directory",
+      "Border & Shadow Settings overview": "Border & Shadow Settings overview",
+      "Colors Settings overview": "Colors Settings overview",
+      "Dimension Settings overview": "Dimension Settings overview"
+    }
+  },
+  {
+    "module": "Embed blocks",
+    "Description": "* Amazon Kindle Embed.",
+    "Submodules": {
+      "Amazon Kindle Embed": "Amazon Kindle Embed",
+      "Crowdsignal embed": "Crowdsignal embed",
+      "Dailymotion embed": "Dailymotion embed",
+      "Instagram embed": "Instagram embed",
+      "Kickstarter embed": "Kickstarter embed",
+      "Pinterest embed": "Pinterest embed",
+      "Pocket Casts embed": "Pocket Casts embed",
+      "ReverbNation embed": "ReverbNation embed",
+      "Screencast embed": "Screencast embed",
+      "Slideshare embed": "Slideshare embed"
+    }
+  },
+  {
+    "module": "Site Editor",
+    "Description": "* Command Palette.",
+    "Submodules": {
+      "Command Palette": "Command Palette",
+      "Site Editor navigation": "Site Editor navigation",
+      "Site Editor Pages": "Site Editor Pages",
+      "Site Editor Patterns": "Site Editor Patterns"
+    }
+  },
+  {
+    "module": "Insert/edit link",
+    "Description": "Enter the destination URL.",
+    "Submodules": {}
+  },
+  {
+    "module": "FAQs",
+    "Description": "* FAQ I make changes and nothing happens.",
+    "Submodules": {
+      "FAQ I make changes and nothing happens": "FAQ I make changes and nothing happens",
+      "FAQ Installation": "FAQ Installation",
+      "FAQ My site was hacked": "FAQ My site was hacked",
+      "FAQ Troubleshooting": "FAQ Troubleshooting",
+      "FAQ Work with WordPress": "FAQ Work with WordPress"
+    }
+  },
+  {
+    "module": "About WordPress",
+    "Description": "* Learn about WordPress origins and version history.",
+    "Submodules": {
+      "Become a WordPress contributor": "Become a WordPress contributor",
+      "Learn about WordPress origins and version history": "Learn about WordPress origins and version history",
+      "Supported Versions": "Supported Versions",
+      "What\u2019s the difference between WordPress.org and WordPress.com?": "What\u2019s the difference between WordPress.org and WordPress.com?",
+      "WordPress Versions": "WordPress Versions"
+    }
+  },
+  {
+    "module": "Enterprise",
+    "Description": "The WordPress platform has grown to become the dominant market leader for content management.",
+    "Submodules": {}
+  },
+  {
+    "module": "Enterprise use cases",
+    "Description": "Whether as a primary or secondary content management system (CMS), you'll find WordPress being used by enterprises at scale wherever there's a requirement for flexible, cost-effective, and secure creation and distribution of content.",
+    "Submodules": {
+      "Media and publishing": "WordPress powers the sites people visit multiple times every day for news, information, and entertainment.",
+      "E-commerce": "Organizations around the world choose WordPress as their e-commerce solution of choice.",
+      "Content marketing": "WordPress will help you get your brand's story in front of your potential customers quickly and easily.",
+      "Higher education": "Educational institutions use WordPress to power everything, from a departmental blog to an entire university system."
+    }
+  },
+  {
+    "module": "Extensibility",
+    "Description": "Enterprise-level extensions for WordPress span a broad range of functionality, from enhanced search and advanced on-page SEO, to AI-driven content augmentation and developer power tools.",
+    "Submodules": {}
+  },
+  {
+    "module": "Open source",
+    "Description": "This means the source code is made freely available and may be distributed and modified subject to the GPL license.",
+    "Submodules": {
+      "Case studies": "* Abril (PDF)\n* KFF (PDF)\n* NewsCorp Australia (PDF)",
+      "White paper references": "* IDC Report (PDF)\n* WP as a Content Hub (PDF)\n* Personalization (PDF)",
+      "Tutorials": "* Drive Digital Commerce\n* Gutenberg for Enterprise\n* Lead a Successful Digital Transformation",
+      "Additional case studies": "* Drupal to WordPress with Capgemini (PDF)."
+    }
+  },
+  {
+    "module": "Commercial theme",
+    "Description": "This theme is free but offers additional paid commercial upgrades or support.",
+    "Submodules": {
+      "Last updatedNovember 24, 2025": "Last updatedNovember 24, 2025",
+      "Active installations500,000+": "Active installations500,000+",
+      "WordPress version5.6": "WordPress version5.6",
+      "Last updatedOctober 27, 2025": "Last updatedOctober 27, 2025",
+      "Active installations1+ million": "Active installations1+ million",
+      "WordPress version6.0": "WordPress version6.0",
+      "Last updatedDecember 16, 2025": "Last updatedDecember 16, 2025",
+      "WordPress version5.3": "WordPress version5.3"
+    }
+  },
+  {
+    "module": "Downloads per day",
+    "Description": "Active Installations: 500,000+.",
+    "Submodules": {}
+  },
+  {
+    "module": "Ratings",
+    "Description": "* 5,539 5-star reviews5 stars5,539.",
+    "Submodules": {
+      "5,539 5-star reviews5 stars5,539": "5,539 5-star reviews5 stars5,539",
+      "72 4-star reviews4 stars72": "72 4-star reviews4 stars72",
+      "15 3-star reviews3 stars15": "15 3-star reviews3 stars15",
+      "12 2-star reviews2 stars12": "12 2-star reviews2 stars12",
+      "50 1-star reviews1 star50": "50 1-star reviews1 star50",
+      "22 5-star reviews5 stars22": "22 5-star reviews5 stars22",
+      "3 4-star reviews4 stars3": "3 4-star reviews4 stars3",
+      "1 3-star review3 stars1": "1 3-star review3 stars1",
+      "3 2-star reviews2 stars3": "3 2-star reviews2 stars3",
+      "7 1-star reviews1 star7": "7 1-star reviews1 star7"
+    }
+  },
+  {
+    "module": "Support",
+    "Description": "Got something to say? Need help?.",
+    "Submodules": {}
+  },
+  {
+    "module": "Report",
+    "Description": "Does this theme have major issues?.",
+    "Submodules": {}
+  },
+  {
+    "module": "Translations",
+    "Description": "Translate this theme.",
+    "Submodules": {}
+  },
+  {
+    "module": "Browse the code",
+    "Description": "Subversion repository.",
+    "Submodules": {}
+  },
+  {
+    "module": "Style variations (8)",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Community theme",
+    "Description": "This theme is developed and supported by a community.",
+    "Submodules": {
+      "Last updatedDecember 3, 2025": "Last updatedDecember 3, 2025",
+      "Active installations700,000+": "Active installations700,000+",
+      "WordPress version6.4": "WordPress version6.4",
+      "Last updatedNovember 13, 2024": "Last updatedNovember 13, 2024",
+      "Active installations300,000+": "Active installations300,000+",
+      "WordPress version6.1": "WordPress version6.1",
+      "Active installations200,000+": "Active installations200,000+",
+      "WordPress version5.9": "WordPress version5.9",
+      "WordPress version5.3": "WordPress version5.3"
+    }
+  },
+  {
+    "module": "All themes",
+    "Description": "* Twenty Seventeen.",
+    "Submodules": {
+      "Twenty Seventeen": "Twenty Seventeen",
+      "Royal Elementor Kit": "Royal Elementor Kit"
+    }
+  },
+  {
+    "module": "GeneratePress",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Blocksy",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Twenty Seventeen",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Twenty Twenty",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Neve",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Unibiz",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Royal Elementor Kit",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Manisha",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "PopularFX",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Envo One",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Kubio",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Latest themes",
+    "Description": "* MetroNewspaper.",
+    "Submodules": {
+      "Legal Consultant Blocks": "Legal Consultant Blocks",
+      "Responsive Landing Page": "Responsive Landing Page",
+      "Vet Care Center": "Vet Care Center",
+      "Museum Exhibition": "Museum Exhibition"
+    }
+  },
+  {
+    "module": "Lente",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Pro Portfolio",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "The Cozy Blog",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "MetroNewspaper",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "CL Classified",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Legal Consultant Blocks",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Kenta Flow",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Responsive Landing Page",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Vet Care Center",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Museum Exhibition",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Soundscape",
+    "Description": "Description not extracted.",
+    "Submodules": {}
+  },
+  {
+    "module": "Style variations (11)",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Style variations (4)",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Commercially supported GPL themes",
+    "Description": "While our directory is full of fantastic themes, sometimes people want to use something that they know has support behind it, and don\u2019t mind paying for that.",
+    "Submodules": {}
+  },
+  {
+    "module": "Themes List",
+    "Description": "If you would like to be included in this list please send your info to themes at wordpress dot org.",
+    "Submodules": {
+      "OceanWP": "If you would like to be included in this list please send your info to themes at wordpress dot org.",
+      "Good Looking Themes": "Good Looking Themes",
+      "Themonic Themes": "Themonic Themes",
+      "Buy WP Templates": "Buy WP Templates",
+      "Productive Minds": "Productive Minds",
+      "Cryout Creations": "Cryout Creations",
+      "ThemeinProgress": "ThemeinProgress",
+      "Blogging Theme Styles": "Blogging Theme Styles",
+      "Gradient Themes": "Gradient Themes"
+    }
+  },
+  {
+    "module": "Guidelines & resources",
+    "Description": "To ensure that WordPress users are guaranteed a good experience, every theme in the directory is reviewed by the Themes team.",
+    "Submodules": {
+      "Read thetheme review guidelinesand follow thesubmission requirements.": "Read thetheme review guidelinesand follow thesubmission requirements.",
+      "Test your theme using theTheme...": "Test your theme using theTheme Unit Test databefore you upload and submit."
+    }
+  },
+  {
+    "module": "Block themes",
+    "Description": "* MetroNewspaper.",
+    "Submodules": {
+      "Legal Consultant Blocks": "Legal Consultant Blocks",
+      "Vet Care Center": "Vet Care Center",
+      "Financial Advisor": "Financial Advisor",
+      "Expert Influencer Agency": "Expert Influencer Agency",
+      "Bike Repair Garage": "Bike Repair Garage"
+    }
+  },
+  {
+    "module": "Cosmetics Shop",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Pixel Grove",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Financial Advisor",
+    "Description": "",
+    "Submodules": {}
+  },
+  {
+    "module": "Expert Influencer Agency",
+    "Description": "",
+    "Submodules": {}
+  }
+]
